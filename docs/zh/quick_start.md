@@ -128,7 +128,7 @@ sonic-cpp是一个header-only库，使用时只需要包含头文件目录即可
 3. 执行如下命令验证鲲鹏优化部分使能是否成功。
 
    ```bash
-   objdump -d ./example | grep z0 | grep match
+   objdump -d ./example-test | grep z0 | grep match
    ```
 
    回显如下结果说明使能成功。
