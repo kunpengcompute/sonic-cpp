@@ -1,5 +1,7 @@
 # 快速入门
 
+本文档介绍sonic-cpp在鲲鹏950处理器上的SVE2-256优化使能方法，涵盖环境要求、优化补丁的获取与合入、性能测试及使能结果验证的完整步骤，适用于需要在鲲鹏950平台提升Json序列化性能的开发人员。
+
 ## 环境要求
 
 - 已验证的硬件配置：鲲鹏950处理器，支持NEON/SVE/SVE2指令集
@@ -126,12 +128,12 @@ sonic-cpp是一个header-only库，使用时只需要包含头文件目录即可
 3. 执行如下命令验证鲲鹏优化部分使能是否成功。
 
    ```bash
-   objdump -d ./example | grep z0 | grep match
+   objdump -d ./example-test | grep z0 | grep match
    ```
 
    回显如下结果说明使能成功。
 
-   ```text
+   ```output
        41e4:       45218011        nmatch  p1.b, p0/z, z0.b, z1.b
        41f8:       45218011        nmatch  p1.b, p0/z, z0.b, z1.b
        42e0:       45218011        nmatch  p1.b, p0/z, z0.b, z1.b
@@ -152,3 +154,9 @@ sonic-cpp是一个header-only库，使用时只需要包含头文件目录即可
        559c:       45218011        nmatch  p1.b, p0/z, z0.b, z1.b
        7454:       45208031        nmatch  p1.b, p0/z, z1.b, z0.b
    ```
+
+## 修订记录
+ 
+| 文档版本 | 发布日期 | 修改说明 |
+| :--- | :--- | :--- |
+| 01 | 2026-03-30 | 第一次正式发布。 |

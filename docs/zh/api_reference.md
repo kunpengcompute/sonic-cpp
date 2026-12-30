@@ -61,7 +61,7 @@ int main() {
 
 运行结果：
 
-```text
+```output
 Parse success!
 ```
 
@@ -119,6 +119,12 @@ int main() {
 
 运行结果：
 
-```text
+```output
 Serialized: {"name":"test","value":123}
 ```
+
+## 修订记录
+ 
+| 文档版本 | 发布日期 | 修改说明 |
+| :--- | :--- | :--- |
+| 01 | 2026-03-30 | 第一次正式发布。 |
