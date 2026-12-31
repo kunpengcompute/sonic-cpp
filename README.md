@@ -42,8 +42,8 @@ sonic-cpp补丁安装和使能的详细步骤，请参见《[快速入门](docs/
 
 | 资源名称 | 资源简介 |
 | --------- | --------- |
-| 《[快速入门](./docs/zh/quick_start.md)》 | 提供sonic-cpp补丁安装和使能的快速入门指导。 |
 | 《[版本说明书](./docs/zh/release_notes.md)》 | 提供sonic-cpp补丁仓发布版本的基础信息和特性更新信息。 |
+| 《[快速入门](./docs/zh/quick_start.md)》 | 提供sonic-cpp补丁安装和使能的快速入门指导。 |
 | 《[API参考](./docs/zh/api_reference.md)》 | 提供接口说明、接口调用示例等。 |
 
 ## 免责声明
